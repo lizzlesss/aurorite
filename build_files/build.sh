@@ -13,6 +13,8 @@ dnf config-manager enable \
     fedora-multimedia \
     terra
 
+echo "priority=1" | tee -a /usr/share/dnf5/repos.d/terra.repo
+
 dnf install -y \
     btrfs-assistant \
     dmemcg-booster \
