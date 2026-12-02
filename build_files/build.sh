@@ -19,13 +19,13 @@ dnf install -y \
     gamescope \
     kcgroups-dmemcg \
     steam \
-    terra-mangohud \
     terra-release-extras
 
 dnf config-manager enable \
     terra-extras
 
 dnf install -y \
+    terra-mangohud \
     waydroid-nvidia
 
 dnf copr enable -y sirlucjan/scx-scheds-cargo
