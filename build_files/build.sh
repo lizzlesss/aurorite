@@ -14,6 +14,7 @@ dnf config-manager enable \
     terra
 
 dnf install -y \
+    btrfs-assistant \
     dmemcg-booster \
     gamescope \
     kcgroups-dmemcg \
