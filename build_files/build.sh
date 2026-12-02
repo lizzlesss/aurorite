@@ -18,8 +18,8 @@ dnf install -y \
     dmemcg-booster \
     gamescope \
     kcgroups-dmemcg \
-    mangohud \
     steam \
+    terra-mangohud \
     terra-release-extras
 
 dnf config-manager enable \
