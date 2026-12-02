@@ -18,6 +18,7 @@ dnf install -y \
     dmemcg-booster \
     gamescope \
     kcgroups-dmemcg \
+    mangohud \
     steam \
     terra-release-extras
 
@@ -25,7 +26,6 @@ dnf config-manager enable \
     terra-extras
 
 dnf install -y \
-    terra-mangohud \
     waydroid-nvidia
 
 dnf copr enable -y sirlucjan/scx-scheds-cargo
